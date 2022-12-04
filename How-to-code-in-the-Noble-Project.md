@@ -1,7 +1,7 @@
 Welcome to the noble-project wiki!
 
 # How to start coding the project
-- click branches and create a new branch with your name.
+- In <> code, click branches and create a new branch with your name.
 - open VSCode and code in your branch. 
 - In VSCode version control, commit all of your changes to GitHub so that everyone can see. (make sure you name the requests something specific ie. "update nav css" or "add new html file", and make sure it is in present tense)
 
